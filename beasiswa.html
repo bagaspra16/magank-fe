@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="public/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="public/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="public/favicon-16x16.png"
+    />
+    <link rel="manifest" href="public/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Magank | Beasiswa</title>
+  </head>
+  <body>
+    <nav class="bg-[#eea628]">
+      <div
+        class="flex flex-row justify-between items-center px-4 md:px-[90px] py-2 w-full font-semibold text-white"
+      >
+        <div class="w-full text-xl md:text-2xl text-center">
+          <span class="text-center"
+            >Ayo bantu MAGANK! ajak teman kamu rintis karir dari
+            <a href="#invite">
+              <span class="text-[#373362] text-link hover:underline"
+                >Sekarang!</span
+              >
+            </a>
+          </span>
+        </div>
+        <a href="#">
+          <img
+            src="public/images/icon-close-quest.svg"
+            alt="close button"
+            class="w-4 h-4 md:w-auto md:h-auto"
+          />
+        </a>
+      </div>
+      <div class="bg-[#fff5ea] py-4 px-4 md:px-[85px]">
+        <div
+          class="flex flex-row justify-between items-center w-full font-bold"
+        >
+          <div class="flex flex-row items-center space-x-4 md:space-x-8">
+            <a href="/index.html" class="hover:opacity-75 transition-all">
+              <img
+                src="public/android-chrome-192x192.png"
+                class="object-contain h-12 w-12"
+              />
+            </a>
+            <div
+              class="hidden lg:flex flex-row space-x-6 md:space-x-12 text-[16px] md:text-[24px]"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              >
+            </div>
+          </div>
+          <div
+            class="hidden lg:flex flex-row space-x-4 md:space-x-8 text-[16px] md:text-[24px] items-center"
+          >
+            <a href="/login.html" class="flex flex-row space-x-1 items-center">
+              <span class="hover:underline hover:opacity-50 transition-all"
+                >Masuk</span
+              >
+            </a>
+            <span
+              class="shrink-0 bg-black border-black border-solid border-[2px] h-[20px] w-[2px] md:h-[25px] md:w-[2px]"
+            ></span>
+            <a href="/login.html" class="flex flex-row space-x-1 items-center">
+              <span class="hover:underline hover:opacity-50 transition-all"
+                >Daftar</span
+              >
+            </a>
+          </div>
+          <div class="lg:hidden">
+            <button id="menu-btn" class="text-[#eea628] focus:outline-none">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16m-7 6h7"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <div id="menu" class="relative inline-block hidden">
+            <div
+              class="lg:hidden absolute z-10 right-0 top-0 mt-2 py-2 px-4 bg-[#eea628] rounded-xl flex flex-col space-y-2"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              ><a
+                href="/login.html"
+                class="flex flex-row space-x-1 items-center"
+              >
+                <span class="hover:underline hover:opacity-50 transition-all"
+                  >Masuk</span
+                >
+              </a>
+              <a
+                href="/login.html"
+                class="flex flex-row space-x-1 items-center"
+              >
+                <span class="hover:underline hover:opacity-50 transition-all"
+                  >Daftar</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main
+      class="flex justify-center items-center px-16 py-24 w-full bg-[#F3FFDE] max-md:px-5 max-md:max-w-full"
+    >
+      <div
+        class="flex flex-col mb-20 w-full max-w-[1646px] max-md:mb-10 max-md:max-w-full"
+      >
+        <form
+          class="flex gap-4 px-6 pt-3 pb-2 text-2xl bg-white border border-black border-solid rounded-[45px] text-stone-300 max-md:flex-wrap max-md:px-2 max-md:gap-2 max-md:text-base"
+        >
+          <span class="shrink-0 self-start mt-1 max-md:mt-0">
+            <img
+              src="public/images/icon-search.png"
+              alt="icon-search"
+              class="max-md:w-4 max-md:h-4"
+            />
+          </span>
+          <label for="searchInput" class="sr-only"
+            >Cari Nama Perusahaan, Industri, Jurusan, Universitas, Topik</label
+          >
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Cari Nama Perusahaan, Industri, Jurusan, Universitas, Topik"
+            class="flex-auto max-md:max-w-full bg-transparent border-none text-black outline-none"
+          />
+        </form>
+        <section
+          class="flex flex-col self-center mt-32 w-full max-w-[1326px] max-md:mt-10 max-md:max-w-full"
+        >
+          <h2 class="self-start mt-12 ml-3 text-4xl font-bold text-stone-900 max-md:mt-6 max-md:ml-2 max-md:text-2xl">
+            Dapatkan Beasiswa untuk Bantu Perkuliahan-mu!
+          </h2>
+          <div class="mt-14 max-md:mt-10 max-md:max-w-full">
+            <div class="flex gap-1 max-md:flex-col max-md:gap-0 w-[100%]">
+              <article class="flex flex-col ml-5 max-md:ml-0 max-md:w-full">
+                <div
+                  class="flex flex-col grow justify-center w-full max-md:mt-8"
+                >
+                  <img
+                    loading="lazy"
+                    src="public/images/beasiswa-image (1).svg"
+                    class="w-full aspect-[1.39]"
+                    alt="Beasiswa information"
+                  />
+                </div>
+              </article>
+              <article class="flex flex-col ml-5 max-md:ml-0 max-md:w-full">
+                <div
+                  class="flex flex-col grow justify-center w-full max-md:mt-8"
+                >
+                  <img
+                    loading="lazy"
+                    src="public/images/beasiswa-image (2).svg"
+                    class="w-full aspect-[1.39]"
+                    alt="Scholarship details"
+                  />
+                </div>
+              </article>
+              <article class="flex flex-col ml-5 max-md:ml-0 max-md:w-full">
+                <div
+                  class="flex flex-col grow justify-center w-full max-md:mt-8"
+                >
+                  <img
+                    loading="lazy"
+                    src="public/images/beasiswa-image (3).svg"
+                    class="w-full aspect-[1.39]"
+                    alt="Additional scholarship information"
+                  />
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script>
+      document.getElementById("menu-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

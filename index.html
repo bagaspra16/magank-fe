@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="public/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="public/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="public/favicon-16x16.png"
+    />
+    <link rel="manifest" href="public/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Magank</title>
+  </head>
+  <body>
+    <nav class="bg-[#eea628]">
+      <div
+        class="flex flex-col xl:flex-row justify-between items-center py-2 mx-4 lg:mx-[90px] text-white"
+      >
+        <div class="flex flex-row space-x-2 items-center">
+          <img src="public/images/icon-contact-cover.svg" class="w-6 h-6" />
+          <span>+62 881-3017-499</span>
+        </div>
+        <div class="flex flex-row space-x-8 items-center mt-2 xl:mt-0">
+          <a
+            href="/login.html"
+            class="flex flex-row space-x-2 items-center hover:opacity-50 transition-all"
+          >
+            <img src="public/images/icon-register-cover.svg" class="w-6 h-6" />
+            <span>Register</span>
+          </a>
+          <a
+            href="/login.html"
+            class="flex flex-row space-x-2 items-center hover:opacity-50 transition-all"
+          >
+            <img src="public/images/icon-login-cover.svg" class="w-6 h-6" />
+            <span>Login</span>
+          </a>
+        </div>
+      </div>
+      <div class="bg-[#fff5ea] py-4">
+        <div class="flex justify-between items-center mx-4 lg:mx-[85px]">
+          <a href="/index.html" class="hover:opacity-75 transition-all">
+            <img
+              src="public/images/logo magank full.png"
+              class="w-[150px] lg:w-[200px]"
+            />
+          </a>
+          <div class="lg:hidden">
+            <button id="menu-btn" class="text-[#eea628] focus:outline-none">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16m-7 6h7"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <div
+            id="menu"
+            class="hidden lg:flex flex-col lg:flex-row space-y-4 lg:space-y-0 lg:space-x-12 font-bold"
+          >
+            <a
+              href="/index.html"
+              class="hover:underline hover:opacity-50 transition-all"
+              >Home</a
+            >
+            <a
+              href="/quest.html"
+              class="hover:underline hover:opacity-50 transition-all"
+              >Pages</a
+            >
+            <a
+              href="#blog"
+              class="hover:underline hover:opacity-50 transition-all"
+              >Blog</a
+            >
+            <a
+              href="#kontak"
+              class="hover:underline hover:opacity-50 transition-all"
+              >Kontak</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="relative">
+      <img
+        src="public/images/cover.webp"
+        class="object-fill h-screen lg:h-full lg:object-contain lg:w-full pointer-events-none"
+      />
+      <div
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-black w-full h-full z-10 opacity-40"
+      ></div>
+      <div
+        class="absolute text-nowrap text-white mx-4 text-center md:text-left lg:mx-[90px] top-1/2 left-1/2 -translate-x-1/2 md:left-0 md:-translate-x-0 -translate-y-1/2 space-y-4 xl:space-y-12 z-20"
+      >
+        <h1 class="text-xl lg:text-2xl">WE ARE HERE TO HELP YOU</h1>
+        <h1 class="text-4xl lg:text-[60px] xl:text-[90px] font-bold">
+          WELCOME TO MAGANK
+        </h1>
+        <p class="text-xl lg:text-3xl leading-snug">
+          Bingung Cari Pengalaman Kerja yang Sesuai?<br />Dapatkan Pekerjaan
+          Pertama-mu Disini!
+        </p>
+        <p class="text-xl lg:text-3xl leading-snug"></p>
+        <div class="mt-8 lg:mt-12">
+          <a
+            class="bg-[#eea628] font-bold text-black rounded-lg p-2 hover:bg-[#1f1f1f] hover:text-white transition-all text-lg lg:text-[32px]"
+            href="/quest.html"
+          >
+            GET STARTED
+          </a>
+        </div>
+      </div>
+    </main>
+    <script>
+      document.getElementById("menu-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="public/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="public/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="public/favicon-16x16.png"
+    />
+    <link rel="manifest" href="public/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Magank | Quest</title>
+  </head>
+  <body>
+    <nav class="bg-[#eea628]">
+      <div
+        class="flex flex-row justify-between items-center px-4 md:px-[90px] py-2 w-full font-semibold text-white"
+      >
+        <div class="w-full text-xl md:text-2xl text-center">
+          <span class="text-center"
+            >Ayo bantu MAGANK! ajak teman kamu rintis karir dari
+            <a href="#invite">
+              <span class="text-[#373362] text-link hover:underline"
+                >Sekarang!</span
+              >
+            </a>
+          </span>
+        </div>
+        <a href="#">
+          <img
+            src="public/images/icon-close-quest.svg"
+            alt="close button"
+            class="w-4 h-4 md:w-auto md:h-auto"
+          />
+        </a>
+      </div>
+      <div class="bg-[#fff5ea] py-4 px-4 md:px-[85px]">
+        <div
+          class="flex flex-row justify-between items-center w-full font-bold"
+        >
+          <div
+            class="flex flex-row items-center space-x-4 md:space-x-8"
+          >
+            <a href="/index.html" class="hover:opacity-75 transition-all">
+              <img
+                src="public/android-chrome-192x192.png"
+                class="object-contain h-12 w-12"
+              />
+            </a>
+            <div
+              class="hidden lg:flex flex-row space-x-6 md:space-x-12 text-[16px] md:text-[24px]"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              >
+            </div>
+          </div>
+          <div
+            class="hidden lg:flex flex-row space-x-4 md:space-x-8 text-[16px] md:text-[24px] items-center"
+          >
+            <a href="/login.html" class="flex flex-row space-x-1 items-center">
+              <span class="hover:underline hover:opacity-50 transition-all"
+                >Masuk</span
+              >
+            </a>
+            <span
+              class="shrink-0 bg-black border-black border-solid border-[2px] h-[20px] w-[2px] md:h-[25px] md:w-[2px]"
+            ></span>
+            <a href="/login.html" class="flex flex-row space-x-1 items-center">
+              <span class="hover:underline hover:opacity-50 transition-all"
+                >Daftar</span
+              >
+            </a>
+          </div>
+          <div class="lg:hidden">
+            <button id="menu-btn" class="text-[#eea628] focus:outline-none">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16m-7 6h7"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <div id="menu" class="relative inline-block hidden">
+            <div
+              class="lg:hidden absolute z-10 right-0 top-0 mt-2 py-2 px-4 bg-[#eea628] rounded-xl flex flex-col space-y-2"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              ><a
+                href="/login.html"
+                class="flex flex-row space-x-1 items-center"
+              >
+                <span class="hover:underline hover:opacity-50 transition-all"
+                  >Masuk</span
+                >
+              </a>
+              <a
+                href="/login.html"
+                class="flex flex-row space-x-1 items-center"
+              >
+                <span class="hover:underline hover:opacity-50 transition-all"
+                  >Daftar</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main
+      class="flex justify-center items-center bg-[url('/public/images/cover-quest.webp')] px-5 xl:px-16 py-20 w-full max-md:px-5 max-md:max-w-full"
+    >
+      <div
+        class="flex flex-col md:flex-row gap-5 space-x-0 md:space-x-12 justify-between mt-10 md:mt-20 mb-1.5 w-full max-w-[1200px] max-md:flex-wrap max-md:mt-10 max-md:max-w-full"
+      >
+        <article class="flex flex-col">
+          <div
+            class="flex flex-col justify-center items-center bg-white shadow-sm aspect-square rounded-[40px]"
+          >
+          <a href="#">
+            <img
+              loading="lazy"
+              src="public/images/content-quest-1.svg"
+              alt="Quest Harian"
+              class="w-full aspect-[1.8]"            
+            />
+          </a>
+          </div>
+          <h2
+            class="self-center mt-6 md:mt-9 text-3xl md:text-4xl font-bold text-stone-900"
+          >
+            Quest Harian
+          </h2>
+          <p
+            class="mt-4 md:mt-8 text-2xl md:text-3xl text-center text-stone-900"
+          >
+            Selesaikan Tugas Harian <br />
+            Untuk Nambahin Cuan
+          </p>
+        </article>
+        <article class="flex flex-col">
+          <div
+            class="flex flex-col justify-center items-center bg-white shadow-sm aspect-square rounded-[40px]"
+          >
+          <a href="#">
+            <img
+              loading="lazy"
+              src="public/images/content-quest-2.svg"
+              alt="Quest Bulanan"
+              class="w-full aspect-[1.8]"
+            />
+          </a>
+          </div>
+          <h2
+            class="self-center mt-6 md:mt-9 text-3xl md:text-4xl font-bold text-stone-900"
+          >
+            Quest Bulanan
+          </h2>
+          <p
+            class="mt-4 md:mt-8 text-2xl md:text-3xl text-center text-stone-900"
+          >
+            Temukan Quest dan Dapatkan <br />
+            Gaji Bulanan-mu Disini
+          </p>
+        </article>
+      </div>
+    </main>
+    <script>
+      document.getElementById("menu-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

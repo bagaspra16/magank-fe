@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="public/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="public/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="public/favicon-16x16.png"
+    />
+    <link rel="manifest" href="public/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Magank | Career</title>
+  </head>
+  <body>
+    <nav class="bg-[#eea628]">
+      <div
+        class="flex flex-row justify-between items-center px-4 md:px-[90px] py-2 w-full font-semibold text-white"
+      >
+        <div class="w-full text-xl md:text-2xl text-center">
+          <span class="text-center"
+            >Ayo bantu MAGANK! ajak teman kamu rintis karir dari
+            <a href="#invite">
+              <span class="text-[#373362] text-link hover:underline"
+                >Sekarang!</span
+              >
+            </a>
+          </span>
+        </div>
+        <a href="#">
+          <img
+            src="public/images/icon-close-quest.svg"
+            alt="close button"
+            class="w-4 h-4 md:w-auto md:h-auto"
+          />
+        </a>
+      </div>
+      <div class="bg-[#fff5ea] py-4 px-4 md:px-[85px]">
+        <div
+          class="flex flex-row justify-between items-center w-full font-bold"
+        >
+        <div
+        class="flex flex-row items-center space-x-4 md:space-x-8"
+        >
+            <a href="/index.html" class="hover:opacity-75 transition-all">
+              <img
+                src="public/android-chrome-192x192.png"
+                class="object-contain h-12 w-12"
+              />
+            </a>
+            <div
+              class="hidden lg:flex flex-row space-x-6 md:space-x-12 text-[16px] md:text-[24px]"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              >
+            </div>
+          </div>
+          <div class="relative inline-block">
+            <button
+              id="profile-btn"
+              class="hidden lg:flex flex-row space-x-8 text-[24px] items-center"
+            >
+              <div class="flex flex-row space-x-4 items-center">
+                <span class="hover:underline">Profile</span>
+                <img src="public/images/icon-profile.svg" />
+              </div>
+            </button>
+            <div
+              id="menu-profile"
+              class="absolute hidden flex flex-col space-y-4 bg-[#ebebeb] py-4 pr-12 pl-6 right-0 rounded-xl text-left"
+            >
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/editprofile.html"
+                ><img
+                  src="public/images/icon-notification-status.svg"
+                  class="w-6"
+                />
+                <p>Status</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/pencapaian.html"
+                ><img src="public/images/icon-achievement.svg" class="w-6" />
+                <p>Achievements</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/index.html"
+                ><img src="public/images/icon-logout.svg" class="w-6" />
+                <p>Logout</p>
+              </a>
+            </div>
+          </div>
+          <div class="lg:hidden">
+            <button id="menu-btn" class="text-[#eea628] focus:outline-none">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16m-7 6h7"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <div id="menu" class="relative inline-block hidden">
+            <div
+              class="lg:hidden absolute z-10 right-0 top-0 mt-2 py-2 pl-4 pr-8 bg-[#ebebeb] rounded-xl flex flex-col space-y-2"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              >
+              <span class="border border-black"></span>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="#"
+                ><img
+                  src="public/images/icon-notification-status.svg"
+                  class="w-6"
+                />
+                <p>Status</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/pencapaian.html"
+                ><img src="public/images/icon-achievement.svg" class="w-6" />
+                <p>Achievements</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/index.html"
+                ><img src="public/images/icon-logout.svg" class="w-6" />
+                <p>Logout</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="bg-[#fff5ea] w-full h-full flex flex-col lg:flex-row">
+      <div
+        class="flex flex-col items-center justify-start text-[24px] w-full lg:w-[25%] p-8 text-center"
+      >
+        <img src="public/images/image-profile.webp" class="w-1/2 lg:w-full" />
+        <h2 class="font-bold">Muhammad Azzam Madani</h2>
+        <p>Profesional Influencer</p>
+      </div>
+      <div class="lg:w-[75%] bg-[#373362] p-12">
+        <h1 class="text-white text-[36px] font-bold mb-8 tracking-wide">
+          Pengalaman & Preferensi Karier
+        </h1>
+        <div
+          class="flex flex-row justify-between text-white text-[28px] font-bold tracking-wide mb-8"
+        >
+          <span>Pengalaman saat ini & sebelumnya</span>
+          <button>+ Tambah</button>
+        </div>
+        <div
+          class="bg-[#ebebeb] rounded-lg py-4 px-12 flex flex-row justify-between items-center"
+        >
+          <div class="flex flex-col space-y-2">
+            <span class="font-bold text-[24px]"
+              >Bagikan Profil Saya Kepada Rekruter</span
+            >
+            <p class="text-[16px]">
+              Rekruter dapat melihat profil Anda dan menghubungi Anda untuk
+              peluang pekerjaan yang menarik
+            </p>
+          </div>
+          <label class="inline-flex items-center cursor-pointer self-center">
+            <input type="checkbox" value="" class="sr-only peer" />
+            <div
+              class="relative w-14 h-7 bg-gray-600 rounded-full peer peer-focus:ring-4 peer-focus:ring-yellow-300 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:start-[4px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-[#eea628]"
+            ></div>
+          </label>
+        </div>
+        <div class="my-4 flex flex-row w-full space-x-8 justify-center">
+          <div class="flex flex-col space-y-4 w-full">
+            <div>
+              <label
+                for="status"
+                class="block mb-2 text-[20px] font-bold text-white"
+                >Status Mencari Kerja</label
+              >
+              <select
+                id="status"
+                class="bg-[#ebebeb] text-gray-900 text-sm rounded-lg block w-full p-2.5"
+              >
+                <option selected>Pilih status</option>
+                <option value="US">Available</option>
+                <option value="CA">Hired</option>
+              </select>
+            </div>
+            <div>
+              <label
+                for="preferensi"
+                class="block mb-2 text-[20px] font-bold text-white"
+                >Preferensi Posisi</label
+              >
+              <select
+                id="preferensi"
+                class="bg-[#ebebeb] text-gray-900 text-sm rounded-lg block w-full p-2.5"
+              >
+                <option selected>Pilih preferensi</option>
+                <option value="US">Teknologi</option>
+                <option value="CA">Pendidikan</option>
+              </select>
+            </div>
+            <div>
+              <label
+                for="tipekerja"
+                class="block mb-2 text-[20px] font-bold text-white"
+                >Preferensi Pengaturan Pekerjaan</label
+              >
+              <select
+                id="tipekerja"
+                class="bg-[#ebebeb] text-gray-900 text-sm rounded-lg block w-full p-2.5"
+              >
+                <option selected>Pilih tipe tempat kerja</option>
+                <option value="US">Teknologi</option>
+                <option value="CA">Pendidikan</option>
+              </select>
+            </div>
+            <div>
+              <label
+                for="perusahaan"
+                class="block mb-2 text-[20px] font-bold text-white"
+                >Sembunyikan Profil Saya dari Perusahaan Ini</label
+              >
+              <select
+                id="perusahaan"
+                class="bg-[#ebebeb] text-gray-900 text-sm rounded-lg block w-full p-2.5"
+              >
+                <option selected>Pilih perusahaan</option>
+                <option value="US">Company 1</option>
+                <option value="CA">Company 2</option>
+              </select>
+            </div>
+          </div>
+          <div class="flex flex-col space-y-4 w-full">
+            <div>
+              <label
+                for="gaji"
+                class="block mb-2 text-[20px] font-bold text-white"
+                >Berapa nominal gaji terendah yang akan Anda ajukan?</label
+              >
+              <div class="flex">
+                <span
+                  class="px-3 pb-2 pt-1 text-[20px] text-white font-bold bg-[#eea628] rounded-s-md text-center inline-flex items-center"
+                >
+                  Rp.
+                </span>
+                <input
+                  type="number"
+                  id="gaji"
+                  class="rounded-none rounded-e-lg bg-[#ebebeb] text-gray-900 block flex-1 min-w-0 w-full text-sm border-gray-300 p-2.5"
+                  placeholder="Avg. salary for your experience is ~IDR 1.5M"
+                />
+              </div>
+            </div>
+            <div>
+              <label
+                for="keterampilan"
+                class="block mb-2 text-[20px] font-bold text-white"
+                >Keterampilan Keahlian</label
+              >
+              <input
+                type="text"
+                id="keterampilan"
+                class="rounded-lg bg-[#ebebeb] text-gray-900 block w-full text-sm p-2.5"
+                placeholder=""
+              />
+            </div>
+            <div>
+              <label
+                for="durasi"
+                class="block mb-2 text-[20px] font-bold text-white"
+                >Durasi Kerja Pasca Lulus & Penuh Waktu</label
+              >
+              <div class="flex">
+                <input
+                  type="number"
+                  id="durasi"
+                  class="rounded-none rounded-l-lg bg-[#ebebeb] text-gray-900 block flex-1 min-w-0 w-full text-sm border-gray-300 p-2.5"
+                  placeholder="0"
+                />
+                <span
+                  class="px-3 pb-2 pt-1 text-[20px] text-white font-bold bg-[#eea628] rounded-r-md text-center inline-flex items-center"
+                >
+                  Tahun
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script>
+      document.getElementById("profile-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu-profile");
+        menu.classList.toggle("hidden");
+      });
+      document.getElementById("menu-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

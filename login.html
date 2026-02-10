@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="public/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="public/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="public/favicon-16x16.png"
+    />
+    <link rel="manifest" href="public/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Magank | Login</title>
+  </head>
+  <body>
+    <nav class="bg-[#eea628]">
+      <div
+        class="flex flex-row justify-between items-center px-4 md:px-[90px] py-2 w-full font-semibold text-white"
+      >
+        <div class="w-full text-xl md:text-2xl text-center">
+          <span class="text-center"
+            >Ayo bantu MAGANK! ajak teman kamu rintis karir dari
+            <a href="#invite">
+              <span class="text-[#373362] text-link hover:underline"
+                >Sekarang!</span
+              >
+            </a>
+          </span>
+        </div>
+        <a href="#">
+          <img
+            src="public/images/icon-close-quest.svg"
+            alt="close button"
+            class="w-4 h-4 md:w-auto md:h-auto"
+          />
+        </a>
+      </div>
+      <div class="bg-[#fff5ea] py-4 px-4 md:px-[85px]">
+        <div
+          class="flex flex-row justify-between items-center w-full font-bold"
+        >
+        <div
+        class="flex flex-row items-center space-x-4 md:space-x-8"
+        > 
+            <a href="/index.html" class="hover:opacity-75 transition-all">
+              <img
+                src="public/android-chrome-192x192.png"
+                class="object-contain h-12 w-12"
+              />
+            </a>
+            <div
+              class="hidden lg:flex flex-row space-x-6 md:space-x-12 text-[16px] md:text-[24px]"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              >
+            </div>
+          </div>
+          <div
+            class="hidden lg:flex flex-row space-x-4 md:space-x-8 text-[16px] md:text-[24px] items-center"
+          >
+            <a href="/login.html" class="flex flex-row space-x-1 items-center">
+              <span class="hover:underline hover:opacity-50 transition-all"
+                >Masuk</span
+              >
+            </a>
+            <span
+              class="shrink-0 bg-black border-black border-solid border-[2px] h-[20px] w-[2px] md:h-[25px] md:w-[2px]"
+            ></span>
+            <a href="/login.html" class="flex flex-row space-x-1 items-center">
+              <span class="hover:underline hover:opacity-50 transition-all"
+                >Daftar</span
+              >
+            </a>
+          </div>
+          <div class="lg:hidden">
+            <button id="menu-btn" class="text-[#eea628] focus:outline-none">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16m-7 6h7"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <div id="menu" class="relative inline-block hidden">
+            <div
+              class="lg:hidden absolute z-10 right-0 top-0 mt-2 py-2 px-4 bg-[#eea628] rounded-xl flex flex-col space-y-2"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              ><a
+                href="/login.html"
+                class="flex flex-row space-x-1 items-center"
+              >
+                <span class="hover:underline hover:opacity-50 transition-all"
+                  >Masuk</span
+                >
+              </a>
+              <a
+                href="/login.html"
+                class="flex flex-row space-x-1 items-center"
+              >
+                <span class="hover:underline hover:opacity-50 transition-all"
+                  >Daftar</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="flex flex-col md:flex-row w-full h-full bg-[#f3ffde]">
+      <div class="w-full md:w-[75%] h-full p-6 md:p-12">
+        <form
+          action="#"
+          method="POST"
+          class="w-full md:w-[80%] lg:w-[75%] xl:w-[50%] mx-auto"
+        >
+          <h1
+            class="font-bold text-[24px] md:text-[32px] text-center lg:text-left mb-4"
+          >
+            Sign In
+          </h1>
+          <p class="text-[16px] md:text-[24px]">
+            Ayo raih segala mimpimu di sini!
+          </p>
+          <div class="my-4 flex flex-col">
+            <label for="email" class="text-[16px] md:text-[20px]">Email</label>
+            <input
+              type="text"
+              id="email"
+              name="email"
+              placeholder="Maganker@email.com"
+              class="mt-1 px-4 py-2 w-full rounded-sm border-gray-300 focus:border-indigo-500 focus:ring focus:ring-indigo-200 focus:ring-opacity-50 border-2 border-gray-600"
+            />
+          </div>
+          <div class="flex flex-col">
+            <label for="password" class="text-[16px] md:text-[20px]"
+              >Password</label
+            >
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Password"
+              class="mt-1 px-4 py-2 w-full rounded-sm border-gray-300 focus:border-indigo-500 focus:ring focus:ring-indigo-200 focus:ring-opacity-50 border-2 border-gray-600"
+            />
+            <a
+              href="#"
+              class="text-right my-0 text-sm text-[#a09008] hover:underline"
+              >Forgot Password?</a
+            >
+          </div>
+          <a href="/profile.html">
+            <div
+              class="bg-[#aa4309] text-center text-white w-full py-2 rounded-3xl font-bold mt-8 hover:opacity-75 transition-all"
+            >
+              Sign in
+            </div>
+          </a>
+          <button
+            type="button"
+            class="bg-white text-[#aa4309] font-bold border-2 border-[#aa4309] rounded-3xl w-full py-2 flex flex-row items-center justify-center space-x-4 my-4 hover:bg-[#aa4309] hover:text-white hover:opacity-75 transition-all"
+          >
+            <img
+              src="https://www.vectorlogo.zone/logos/google/google-icon.svg"
+              class="w-6 h-6"
+            /><span> Sign in with Google </span>
+          </button>
+          <a
+            href="#"
+            class="block mx-auto w-full text-center text-[#a09008] font-bold hover:underline"
+            >Belum punya akun? Daftar jadi MAGANGKERS!</a
+          >
+        </form>
+      </div>
+      <div class="hidden md:block w-full md:w-[25%]">
+        <img
+          src="public/images/bg-signin.webp"
+          class="w-full h-full object-cover"
+        />
+      </div>
+    </main>
+    <script>
+      document.getElementById("menu-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

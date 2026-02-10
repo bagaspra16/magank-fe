@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="public/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="public/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="public/favicon-16x16.png"
+    />
+    <link rel="manifest" href="public/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Magank | Edit Profile</title>
+  </head>
+  <body>
+    <nav class="bg-[#eea628]">
+      <div
+        class="flex flex-row justify-between items-center px-4 md:px-[90px] py-2 w-full font-semibold text-white"
+      >
+        <div class="w-full text-xl md:text-2xl text-center">
+          <span class="text-center"
+            >Ayo bantu MAGANK! ajak teman kamu rintis karir dari
+            <a href="#invite">
+              <span class="text-[#373362] text-link hover:underline"
+                >Sekarang!</span
+              >
+            </a>
+          </span>
+        </div>
+        <a href="#">
+          <img
+            src="public/images/icon-close-quest.svg"
+            alt="close button"
+            class="w-4 h-4 md:w-auto md:h-auto"
+          />
+        </a>
+      </div>
+      <div class="bg-[#fff5ea] py-4 px-4 md:px-[85px]">
+        <div
+          class="flex flex-row justify-between items-center w-full font-bold"
+        >
+        <div
+        class="flex flex-row items-center space-x-4 md:space-x-8"
+        > 
+            <a href="/index.html" class="hover:opacity-75 transition-all">
+              <img
+                src="public/android-chrome-192x192.png"
+                class="object-contain h-12 w-12"
+              />
+            </a>
+            <div
+              class="hidden lg:flex flex-row space-x-6 md:space-x-12 text-[16px] md:text-[24px]"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              >
+            </div>
+          </div>
+          <div class="relative inline-block">
+            <button
+              id="profile-btn"
+              class="hidden lg:flex flex-row space-x-8 text-[24px] items-center"
+            >
+              <div class="flex flex-row space-x-4 items-center">
+                <span class="hover:underline">Profile</span>
+                <img src="public/images/icon-profile.svg" />
+              </div>
+            </button>
+            <div
+              id="menu-profile"
+              class="absolute hidden flex flex-col space-y-4 bg-[#ebebeb] py-4 pr-12 pl-6 right-0 rounded-xl text-left"
+            >
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/editprofile.html"
+                ><img
+                  src="public/images/icon-notification-status.svg"
+                  class="w-6"
+                />
+                <p>Status</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/pencapaian.html"
+                ><img src="public/images/icon-achievement.svg" class="w-6" />
+                <p>Achievements</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/index.html"
+                ><img src="public/images/icon-logout.svg" class="w-6" />
+                <p>Logout</p>
+              </a>
+            </div>
+          </div>
+          <div class="lg:hidden">
+            <button id="menu-btn" class="text-[#eea628] focus:outline-none">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16m-7 6h7"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <div id="menu" class="relative inline-block hidden">
+            <div
+              class="lg:hidden absolute z-10 right-0 top-0 mt-2 py-2 pl-4 pr-8 bg-[#ebebeb] rounded-xl flex flex-col space-y-2"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              >
+              <span class="border border-black"></span>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/editprofile.html"
+                ><img
+                  src="public/images/icon-notification-status.svg"
+                  class="w-6"
+                />
+                <p>Status</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/pencapaian.html"
+                ><img src="public/images/icon-achievement.svg" class="w-6" />
+                <p>Achievements</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/index.html"
+                ><img src="public/images/icon-logout.svg" class="w-6" />
+                <p>Logout</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="bg-[#fff5ea] w-full h-full flex flex-col lg:flex-row">
+      <div
+        class="flex flex-col items-center justify-start text-[24px] w-full lg:w-[25%] p-8 text-center"
+      >
+        <img src="public/images/image-profile.webp" class="w-1/2 lg:w-full" />
+        <h2 class="font-bold">Muhammad Azzam Madani</h2>
+        <p>Profesional Influencer</p>
+      </div>
+      <div class="w-full lg:w-[75%] bg-[#373362] p-12">
+        <div class="flex flex-row space-x-4 items-center mb-8">
+          <img src="public/images/icon-edit-user.svg" class="w-12 h-12" />
+          <h1 class="text-white text-[28px] font-bold tracking-wide">
+            Informasi Umum
+          </h1>
+        </div>
+        <div class="flex flex-col mb-4">
+          <label for="email" class="block mb-2 text-[20px] font-bold text-white"
+            >Email</label
+          >
+          <input
+            type="text"
+            id="email"
+            class="rounded-lg bg-[#ebebeb] text-gray-900 block w-full text-sm p-2.5"
+            placeholder="username@gmail.com"
+          />
+        </div>
+        <div class="flex flex-col mb-4">
+          <label
+            for="whatsapp"
+            class="block mb-2 text-[20px] font-bold text-white"
+            >Whatsapp Number</label
+          >
+          <input
+            type="text"
+            id="whatsapp"
+            class="rounded-lg bg-[#ebebeb] text-gray-900 block w-full text-sm p-2.5"
+            placeholder="Start with 62. Ex: 62811998811"
+          />
+        </div>
+        <div class="flex flex-col mb-4">
+          <label
+            for="linkedin"
+            class="block mb-2 text-[20px] font-bold text-white"
+            >Linked In URL</label
+          >
+          <input
+            type="text"
+            id="linkedin"
+            class="rounded-lg bg-[#ebebeb] text-gray-900 block w-full text-sm p-2.5"
+            placeholder="https://www.linkedin.com/in/YourName"
+          />
+        </div>
+        <div class="flex flex-col mb-4">
+          <label
+            for="lasteducation"
+            class="block mb-2 text-[20px] font-bold text-white"
+            >Last Education Institution</label
+          >
+          <input
+            type="text"
+            id="lasteducation"
+            class="rounded-lg bg-[#ebebeb] text-gray-900 block w-full text-sm p-2.5"
+            placeholder="Ex: Universitas Indonesia"
+          />
+        </div>
+        <div class="flex flex-col mb-4">
+          <label
+            for="jurusan"
+            class="block mb-2 text-[20px] font-bold text-white"
+            >Jurusan/Peminatan</label
+          >
+          <input
+            type="text"
+            id="jurusan"
+            class="rounded-lg bg-[#ebebeb] text-gray-900 block w-full text-sm p-2.5"
+            placeholder="Ex: Ekonomi, Ilmu Komputer, Sastra Inggris"
+          />
+        </div>
+        <div class="flex flex-col mb-4">
+          <label
+            for="tahunmasuk"
+            class="block mb-2 text-[20px] font-bold text-white"
+            >Tahun Masuk Kuliah</label
+          >
+          <input
+            type="text"
+            id="tahunmasuk"
+            class="rounded-lg bg-[#ebebeb] text-gray-900 block w-full text-sm p-2.5"
+            placeholder=""
+          />
+        </div>
+      </div>
+    </main>
+    <script>
+      document.getElementById("profile-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu-profile");
+        menu.classList.toggle("hidden");
+      });
+      document.getElementById("menu-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

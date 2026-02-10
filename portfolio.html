@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="public/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="public/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="public/favicon-16x16.png"
+    />
+    <link rel="manifest" href="public/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Magank | CV/Portfolio</title>
+  </head>
+  <body>
+    <nav class="bg-[#eea628]">
+      <div
+        class="flex flex-row justify-between items-center px-4 md:px-[90px] py-2 w-full font-semibold text-white"
+      >
+        <div class="w-full text-xl md:text-2xl text-center">
+          <span class="text-center"
+            >Ayo bantu MAGANK! ajak teman kamu rintis karir dari
+            <a href="#invite">
+              <span class="text-[#373362] text-link hover:underline"
+                >Sekarang!</span
+              >
+            </a>
+          </span>
+        </div>
+        <a href="#">
+          <img
+            src="public/images/icon-close-quest.svg"
+            alt="close button"
+            class="w-4 h-4 md:w-auto md:h-auto"
+          />
+        </a>
+      </div>
+      <div class="bg-[#fff5ea] py-4 px-4 md:px-[85px]">
+        <div
+          class="flex flex-row justify-between items-center w-full font-bold"
+        >
+        <div
+        class="flex flex-row items-center space-x-4 md:space-x-8"
+        >
+            <a href="/index.html" class="hover:opacity-75 transition-all">
+              <img
+                src="public/android-chrome-192x192.png"
+                class="object-contain h-12 w-12"
+              />
+            </a>
+            <div
+              class="hidden lg:flex flex-row space-x-6 md:space-x-12 text-[16px] md:text-[24px]"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              >
+            </div>
+          </div>
+          <div class="relative inline-block">
+            <button
+              id="profile-btn"
+              class="hidden lg:flex flex-row space-x-8 text-[24px] items-center"
+            >
+              <div class="flex flex-row space-x-4 items-center">
+                <span class="hover:underline">Profile</span>
+                <img src="public/images/icon-profile.svg" />
+              </div>
+            </button>
+            <div
+              id="menu-profile"
+              class="absolute hidden flex flex-col space-y-4 bg-[#ebebeb] py-4 pr-12 pl-6 right-0 rounded-xl text-left"
+            >
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/editprofile.html"
+                ><img
+                  src="public/images/icon-notification-status.svg"
+                  class="w-6"
+                />
+                <p>Status</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/pencapaian.html"
+                ><img src="public/images/icon-achievement.svg" class="w-6" />
+                <p>Achievements</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/index.html"
+                ><img src="public/images/icon-logout.svg" class="w-6" />
+                <p>Logout</p>
+              </a>
+            </div>
+          </div>
+          <div class="lg:hidden">
+            <button id="menu-btn" class="text-[#eea628] focus:outline-none">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16m-7 6h7"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <div id="menu" class="relative inline-block hidden">
+            <div
+              class="lg:hidden absolute z-10 right-0 top-0 mt-2 py-2 pl-4 pr-8 bg-[#ebebeb] rounded-xl flex flex-col space-y-2"
+            >
+              <a
+                href="/quest.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Quest</a
+              >
+              <a
+                href="/mentor.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Mentor</a
+              >
+              <a
+                href="/perusahaan.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Perusahaan</a
+              >
+              <a
+                href="/beasiswa.html"
+                class="hover:underline hover:opacity-50 transition-all"
+                >Beasiswa</a
+              >
+              <span class="border border-black"></span>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="#"
+                ><img
+                  src="public/images/icon-notification-status.svg"
+                  class="w-6"
+                />
+                <p>Status</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/pencapaian.html"
+                ><img src="public/images/icon-achievement.svg" class="w-6" />
+                <p>Achievements</p>
+              </a>
+              <a
+                class="flex flex-row items-center space-x-2 hover:underline hover:opacity-75 transition-all"
+                href="/index.html"
+                ><img src="public/images/icon-logout.svg" class="w-6" />
+                <p>Logout</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="w-full bg-[#fff5ea] max-md:pr-5 max-md:max-w-full">
+      <div class="flex gap-5 max-md:flex-col max-md:gap-0">
+        <aside class="flex flex-col w-[29%] mt-20 max-md:ml-0 max-md:w-full">
+          <div class="flex flex-col items-center justify-start text-[24px] w-[105%] p-8 text-center max-md:p-4">
+            <img src="public/images/image-profile.webp" class="w-full max-md:w-[80%] max-md:mx-auto" />
+            <h2 class="font-bold max-md:text-lg">Muhammad Azzam Madani</h2>
+            <p class="max-md:text-sm">Profesional Influencer</p>
+          </div>
+        </aside>
+        <section class="flex flex-col ml-5 w-[70%] bg-[#f3ffde] max-md:ml-0 max-md:w-full max-md:items-center">
+          <div class="flex flex-col px-11 pt-9 pb-20 mt-2.5 w-full text-white rounded-lg bg-[#373362] max-md:px-5 max-md:mt-10 max-md:max-w-full h-[750px] max-md:h-auto">
+            <header class="flex gap-4 self-start ml-3 text-4xl font-bold max-md:ml-2.5 max-md:text-2xl">
+              <img loading="lazy" src="public/images/book-icon.png" alt="" class="shrink-0 aspect-square w-[50px] max-md:w-[30px]" />
+              <h1 class="flex-auto self-start mt-1">CV & Portofolio</h1>
+            </header>
+            <form class="mt-28 max-md:mt-10">
+              <div class="flex gap-4 self-start max-md:flex-wrap">
+                <h2 class="text-3xl font-bold max-md:text-xl">CV</h2>
+                <p class="flex-auto text-2xl max-md:text-lg max-md:max-w-full mt-1">Check CVs That Steal The Spotlight Here</p>
+              </div>
+              <div class="flex flex-row justify-between px-5 py-4 mt-5 text-2xl bg-gray-200 rounded-2xl text-neutral-400 max-md:flex-wrap max-md:max-w-full">
+                <label for="cvUpload" class="flex-auto self-start max-md:text-lg">Upload Your CV In PDF (max. 5MB)</label>
+                <input type="file" id="cvUpload" accept=".pdf" class="sr-only" aria-label="Upload Your CV In PDF (max. 5MB)" />
+              </div>
+              <div class="flex self-start mt-11 whitespace-nowrap max-md:mt-10">
+                <h2 class="grow text-3xl font-bold max-md:text-xl">
+                  Portfolio
+                  <span class="flex-auto text-3xl font-thin max-md:text-xl">(Optional)</span>
+                </h2>
+              </div>
+              <div class="justify-center items-start px-3 py-5 mt-3 text-2xl bg-gray-200 rounded-2xl text-black max-md:pr-5 max-md:max-w-full">
+                <label for="portfolioUrl" class="sr-only">Portfolio URL Link</label>
+                <input type="url" id="portfolioUrl" placeholder="URL Link" class="w-full bg-transparent" aria-label="Portfolio URL Link" />
+              </div>
+              <div class="justify-center items-start px-6 py-5 mt-8 text-2xl bg-gray-200 rounded-2xl text-neutral-400 max-md:px-5 max-md:max-w-full">
+                <label for="portfolioPdf" class="sr-only">Portfolio PDF File</label>
+                <input type="file" id="portfolioPdf" accept=".pdf" class="w-full bg-transparent" aria-label="Portfolio PDF File" />
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+    
+    <script>
+      document.getElementById("profile-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu-profile");
+        menu.classList.toggle("hidden");
+      });
+      document.getElementById("menu-btn").addEventListener("click", () => {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
